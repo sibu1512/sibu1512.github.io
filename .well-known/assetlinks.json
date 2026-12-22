@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "ai.synapse.synapse_ai",
+      "sha256_cert_fingerprints": [
+        "CB:1D:BD:3D:A3:A4:6B:DC:86:28:F3:8A:92:18:03:A1:3F:91:F2:58:CE:77:83:3C:EB:80:EF:14:4C:18:3E:E5"
+      ]
+    }
+  }
+]
